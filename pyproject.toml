@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gex-dealer-hedging"
+version = "0.1.0"
+description = "Net dealer gamma exposure (GEX) from an options chain: flip point, pin zones, positioning read"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "pandas>=2.0", "matplotlib>=3.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

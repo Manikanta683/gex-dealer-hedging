@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-12-11",
+  "spot": 708.982,
+  "source": "synthetic",
+  "expiries": [
+    "2026-12-18",
+    "2027-01-15"
+  ],
+  "total_net_gex_usd_per_pct": -128566633.47263198,
+  "total_positive_gex": 550860839.5708345,
+  "total_negative_gex": -679427473.0434664,
+  "gross_gex": 1230288312.6143007,
+  "net_shares_per_dollar": -25577.485878172527,
+  "n_strikes": 45,
+  "flip_point": 729.303063576291,
+  "max_positive_strike": 700.0,
+  "max_positive_gex": 267987109.4352411,
+  "max_negative_strike": 710.0,
+  "max_negative_gex": -211324748.1289965,
+  "nearest_pin_strike": 705.0,
+  "top_positive": [
+    {
+      "strike": 700.0,
+      "net_gex": 267987109.4352411
+    },
+    {
+      "strike": 715.0,
+      "net_gex": 105601261.77557981
+    },
+    {
+      "strike": 695.0,
+      "net_gex": 81163627.83288223
+    }
+  ],
+  "top_negative": [
+    {
+      "strike": 710.0,
+      "net_gex": -211324748.1289965
+    },
+    {
+      "strike": 730.0,
+      "net_gex": -135088244.39723015
+    },
+    {
+      "strike": 725.0,
+      "net_gex": -122485121.49411964
+    }
+  ],
+  "regime": "MIXED",
+  "net_gex_ratio": -0.10450122313153927,
+  "read_logic": "Positive and negative dealer gamma roughly balance; no dominant dealer flow, so positioning gives no strong read. Spot $708.98 sits below the zero-GEX flip point ($729.30): a move through the flip would change the sign of dealer flow.",
+  "disclaimer": "Positioning snapshot under the standard dealer-position assumption, not a forecast. GEX says where hedging flow pushes, not where price will go."
+}
